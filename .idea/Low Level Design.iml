@@ -8,6 +8,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Creational Design Pattern/Factory Design Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Creational Design Pattern/Prototype Design Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Creational Design Pattern/Singleton Design Pattern" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Adapter Pattern" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
