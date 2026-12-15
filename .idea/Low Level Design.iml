@@ -12,6 +12,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Composite Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Decorator Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Facade Pattern" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Bridge Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Proxy Pattern" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
