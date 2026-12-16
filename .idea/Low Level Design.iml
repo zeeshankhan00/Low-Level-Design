@@ -16,6 +16,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Iterator Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Observer Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Strategy Pattern" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Template Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Bridge Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Flyweight Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Proxy Pattern" isTestSource="false" />
