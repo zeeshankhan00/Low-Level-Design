@@ -12,6 +12,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Composite Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Decorator Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Structural Design Pattern/Facade Pattern" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Command Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Iterator Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Observer Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Strategy Pattern" isTestSource="false" />
