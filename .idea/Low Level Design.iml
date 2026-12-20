@@ -16,6 +16,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Command Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Iterator Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Mediator Pattern" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Memento Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Observer Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/State Pattern" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Behavioral Design Pattern/Strategy Pattern" isTestSource="false" />
